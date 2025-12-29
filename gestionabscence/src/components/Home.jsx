@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import data from "/home/abdelilah/Desktop/New Folder/Gestion-d-abscence/gestionabscence/src/data/etudiants.json";
+import { Link, Navigate } from 'react-router-dom';
 
 const Home = () => {
   const [etudient, setEtudient] = useState(data);
@@ -11,6 +12,7 @@ const Home = () => {
       )
     );
   };
+    
 
   return (
     <div className='container m-5 p-5'>
@@ -62,6 +64,25 @@ const Home = () => {
         </tbody>
       </table>
 
+         <Link
+                  to="/present"
+                  className="btn btn-success rounded-3 mx-3"
+                >
+                  P
+                </Link>
+                <Link
+                  to="/retard"
+                  className="btn btn-primary rounded-3 mx-3"
+                >
+                  R
+                </Link>
+                <Link   
+                  to="/absent"
+                
+                  className="btn btn-danger rounded-3 mx-3"
+                >
+                  A
+                </Link>
       
     </div>
   );
