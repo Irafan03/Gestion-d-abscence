@@ -1,4 +1,3 @@
-import logo from './logo.svg';
 import './App.css';
 import Authentification from './components/authentification';
 
@@ -8,6 +7,7 @@ function App() {
       <Authentification />
     </div>
   );
+
 }
 
 export default App;
