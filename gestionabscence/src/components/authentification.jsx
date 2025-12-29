@@ -3,10 +3,10 @@ import { Navigate} from 'react-router-dom';
 import 'bootstrap/dist/css/bootstrap.min.css'; 
 
 
-// Données statiques des professeurs
+
 const TEACHERS_DATA = [
-  { email: 'Imane@gmail.com', password: '12345' },
-  { email: 'Abdelilah@gmail.ma', password: '12345' }
+  { email: 'imane@gmail.com', password: '12345' },
+  { email: 'abdelilah@gmail.com', password: '12345' }
 ];
 
 function Authentification() {
@@ -21,6 +21,7 @@ function Authentification() {
     const teacher = TEACHERS_DATA.find(
       t => t.email === email && t.password === password
     );
+    console.log(teacher);
 
     if (teacher) {
       setIsLoggedIn(true);
@@ -38,7 +39,8 @@ function Authentification() {
 
 
   if (isLoggedIn) {
-    return <Navigate to="/Home" />;
+    console.log("redirection...");
+    return <Navigate to="/home"  />;
   }
 
 
